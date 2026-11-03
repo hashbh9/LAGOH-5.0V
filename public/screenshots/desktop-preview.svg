@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b16"/>
+      <stop offset="50%" stop-color="#0d1424"/>
+      <stop offset="100%" stop-color="#070b16"/>
+    </linearGradient>
+    <linearGradient id="auroraTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111a2e"/>
+      <stop offset="100%" stop-color="#0d1424"/>
+    </linearGradient>
+    <linearGradient id="visaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="50%" stop-color="#312e81"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1920" height="1080" fill="url(#bgGrad)"/>
+  <circle cx="1600" cy="150" r="600" fill="url(#auroraTop)" filter="blur(120px)"/>
+  <circle cx="200" cy="950" r="500" fill="#14b8a6" fill-opacity="0.2" filter="blur(120px)"/>
+
+  <!-- Top App Navigation & Header -->
+  <rect x="80" y="40" width="1760" height="90" rx="24" fill="url(#cardGrad)" stroke="#6366f1" stroke-opacity="0.25" stroke-width="2"/>
+  <text x="1760" y="98" fill="#ffffff" font-family="system-ui, sans-serif" font-size="36" font-weight="bold" text-anchor="end">لَقَطْه (LAGOH) — الخزنة المشفرة وسجل المعاملات</text>
+  
+  <rect x="120" y="58" width="160" height="54" rx="16" fill="#4f46e5" fill-opacity="0.25" stroke="#6366f1" stroke-width="1.5"/>
+  <text x="200" y="94" fill="#a5b4fc" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" text-anchor="middle">🔒 مشفر محلياً</text>
+
+  <!-- Left Column: Bank Cards & Fast Actions -->
+  <rect x="80" y="160" width="760" height="860" rx="30" fill="url(#cardGrad)" stroke="#6366f1" stroke-opacity="0.2" stroke-width="2"/>
+  <text x="780" y="220" fill="#ffffff" font-family="system-ui, sans-serif" font-size="28" font-weight="bold" text-anchor="end">💳 البطاقات البنكية (المحفظة الذكية)</text>
+
+  <!-- Bank Card -->
+  <rect x="130" y="260" width="660" height="420" rx="28" fill="url(#visaGrad)" stroke="#ffffff" stroke-opacity="0.25" stroke-width="2"/>
+  <text x="180" y="330" fill="#ffffff" font-family="system-ui, sans-serif" font-size="28" font-weight="bold">مصرف الراجحي</text>
+  <text x="730" y="340" fill="#ffffff" font-family="system-ui, sans-serif" font-size="34" font-weight="900" font-style="italic" text-anchor="end">VISA</text>
+  <rect x="180" y="375" width="80" height="55" rx="10" fill="#eab308" stroke="#854d0e" stroke-width="2"/>
+  <text x="460" y="515" fill="#ffffff" font-family="monospace" font-size="38" font-weight="bold" text-anchor="middle" letter-spacing="6">4532 •••• •••• 8891</text>
+  <text x="180" y="615" fill="#94a3b8" font-family="monospace" font-size="16">CARD HOLDER</text>
+  <text x="180" y="650" fill="#ffffff" font-family="monospace" font-size="24" font-weight="bold">MOHAMMED AL-SAUD</text>
+  <rect x="620" y="600" width="120" height="50" rx="14" fill="#000000" fill-opacity="0.4" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1.5"/>
+  <text x="680" y="635" fill="#ffffff" font-family="monospace" font-size="20" font-weight="bold" text-anchor="middle">08/29</text>
+
+  <!-- Quick Action Toolbar -->
+  <rect x="130" y="710" width="660" height="70" rx="20" fill="#0b1120" stroke="#6366f1" stroke-opacity="0.2" stroke-width="1.5"/>
+  <rect x="145" y="722" width="220" height="46" rx="14" fill="#4f46e5"/>
+  <text x="255" y="753" fill="#ffffff" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">نسخ الرقم كاملاً 📋</text>
+  <rect x="380" y="722" width="180" height="46" rx="14" fill="#1e293b"/>
+  <text x="470" y="753" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">إظهار 👁️</text>
+  <rect x="580" y="722" width="90" height="46" rx="14" fill="#3b82f6" fill-opacity="0.2"/>
+  <text x="625" y="753" fill="#60a5fa" font-family="system-ui, sans-serif" font-size="18" text-anchor="middle">✏️ تعديل</text>
+  <rect x="685" y="722" width="90" height="46" rx="14" fill="#ef4444" fill-opacity="0.2"/>
+  <text x="730" y="753" fill="#f87171" font-family="system-ui, sans-serif" font-size="18" text-anchor="middle">🗑️ حذف</text>
+
+  <!-- Right Column: Financial Summary & Vault Categories -->
+  <rect x="880" y="160" width="960" height="240" rx="30" fill="url(#cardGrad)" stroke="#10b981" stroke-opacity="0.25" stroke-width="2"/>
+  <text x="1780" y="220" fill="#ffffff" font-family="system-ui, sans-serif" font-size="28" font-weight="bold" text-anchor="end">📊 ملخص الديون والمستحقات المالية</text>
+  <rect x="920" y="260" width="430" height="110" rx="20" fill="#0f172a" stroke="#10b981" stroke-opacity="0.4" stroke-width="1.5"/>
+  <text x="1310" y="300" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="18" text-anchor="end">إجمالي المستحقات (لك)</text>
+  <text x="1310" y="348" fill="#34d399" font-family="system-ui, sans-serif" font-size="34" font-weight="bold" text-anchor="end">14,250 ﷼</text>
+
+  <rect x="1370" y="260" width="430" height="110" rx="20" fill="#0f172a" stroke="#f43f5e" stroke-opacity="0.4" stroke-width="1.5"/>
+  <text x="1760" y="300" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="18" text-anchor="end">إجمالي الالتزامات (عليك)</text>
+  <text x="1760" y="348" fill="#fb7185" font-family="system-ui, sans-serif" font-size="34" font-weight="bold" text-anchor="end">3,100 ﷼</text>
+
+  <!-- Vault Categories Grid -->
+  <rect x="880" y="430" width="960" height="590" rx="30" fill="url(#cardGrad)" stroke="#6366f1" stroke-opacity="0.2" stroke-width="2"/>
+  <text x="1780" y="490" fill="#ffffff" font-family="system-ui, sans-serif" font-size="28" font-weight="bold" text-anchor="end">🔐 أقسام الخزنة الرقمية الموثوقة</text>
+
+  <rect x="920" y="530" width="280" height="210" rx="24" fill="#0b1120" stroke="#06b6d4" stroke-opacity="0.3" stroke-width="2"/>
+  <text x="1060" y="610" fill="#22d3ee" font-family="system-ui, sans-serif" font-size="44" text-anchor="middle">📶</text>
+  <text x="1060" y="665" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" text-anchor="middle">شبكات الواي فاي</text>
+  <text x="1060" y="700" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="16" text-anchor="middle">QR وتفاصيل الراوتر</text>
+
+  <rect x="1220" y="530" width="280" height="210" rx="24" fill="#0b1120" stroke="#a855f7" stroke-opacity="0.3" stroke-width="2"/>
+  <text x="1360" y="610" fill="#c084fc" font-family="system-ui, sans-serif" font-size="44" text-anchor="middle">✉️</text>
+  <text x="1360" y="665" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" text-anchor="middle">البريد والحسابات</text>
+  <text x="1360" y="700" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="16" text-anchor="middle">التطبيقات المرتبطة</text>
+
+  <rect x="1520" y="530" width="280" height="210" rx="24" fill="#0b1120" stroke="#10b981" stroke-opacity="0.3" stroke-width="2"/>
+  <text x="1660" y="610" fill="#34d399" font-family="system-ui, sans-serif" font-size="44" text-anchor="middle">📝</text>
+  <text x="1660" y="665" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" text-anchor="middle">الملاحظات الآمنة</text>
+  <text x="1660" y="700" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="16" text-anchor="middle">تشفير AES-GCM 256</text>
+</svg>

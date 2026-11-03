@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b16"/>
+      <stop offset="50%" stop-color="#0d1424"/>
+      <stop offset="100%" stop-color="#070b16"/>
+    </linearGradient>
+    <linearGradient id="aurora1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="aurora2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111a2e"/>
+      <stop offset="100%" stop-color="#0d1424"/>
+    </linearGradient>
+    <linearGradient id="btnGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="visaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="50%" stop-color="#312e81"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1080" height="1920" fill="url(#bgGrad)"/>
+  <circle cx="900" cy="200" r="450" fill="url(#aurora1)" filter="blur(80px)"/>
+  <circle cx="150" cy="1700" r="450" fill="url(#aurora2)" filter="blur(90px)"/>
+
+  <!-- Top App Header -->
+  <rect x="40" y="80" width="1000" height="140" rx="30" fill="url(#cardGrad)" stroke="#6366f1" stroke-opacity="0.25" stroke-width="2"/>
+  <text x="960" y="165" fill="#ffffff" font-family="system-ui, sans-serif" font-size="44" font-weight="bold" text-anchor="end">لَقَطْه — الخزنة والديون</text>
+  <circle cx="120" cy="150" r="32" fill="#4f46e5" fill-opacity="0.3"/>
+  <text x="120" y="162" fill="#a5b4fc" font-family="system-ui, sans-serif" font-size="32" text-anchor="middle">🛡️</text>
+
+  <!-- Stats Overview Cards -->
+  <rect x="40" y="260" width="485" height="220" rx="30" fill="url(#cardGrad)" stroke="#10b981" stroke-opacity="0.3" stroke-width="2"/>
+  <text x="480" y="325" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="28" text-anchor="end">لك (مستحقات)</text>
+  <text x="480" y="415" fill="#34d399" font-family="system-ui, sans-serif" font-size="52" font-weight="bold" text-anchor="end">14,250 ﷼</text>
+
+  <rect x="555" y="260" width="485" height="220" rx="30" fill="url(#cardGrad)" stroke="#f43f5e" stroke-opacity="0.3" stroke-width="2"/>
+  <text x="995" y="325" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="28" text-anchor="end">عليك (التزامات)</text>
+  <text x="995" y="415" fill="#fb7185" font-family="system-ui, sans-serif" font-size="52" font-weight="bold" text-anchor="end">3,100 ﷼</text>
+
+  <!-- Section Title -->
+  <text x="1000" y="540" fill="#ffffff" font-family="system-ui, sans-serif" font-size="36" font-weight="bold" text-anchor="end">الخزنة المشفرة — البطاقات البنكية</text>
+
+  <!-- Bank Card Mockup -->
+  <rect x="80" y="580" width="920" height="580" rx="40" fill="url(#visaGrad)" stroke="#ffffff" stroke-opacity="0.25" stroke-width="3"/>
+  <text x="160" y="670" fill="#ffffff" font-family="system-ui, sans-serif" font-size="36" font-weight="bold">مصرف الراجحي</text>
+  <text x="920" y="680" fill="#ffffff" font-family="system-ui, sans-serif" font-size="44" font-weight="900" font-style="italic" text-anchor="end">VISA</text>
+  <rect x="160" y="730" width="100" height="75" rx="15" fill="#eab308" stroke="#854d0e" stroke-width="2"/>
+  <text x="540" y="930" fill="#ffffff" font-family="monospace" font-size="52" font-weight="bold" text-anchor="middle" letter-spacing="10">4532 •••• •••• 8891</text>
+  <text x="160" y="1070" fill="#94a3b8" font-family="monospace" font-size="22">CARD HOLDER</text>
+  <text x="160" y="1115" fill="#ffffff" font-family="monospace" font-size="32" font-weight="bold">MOHAMMED AL-SAUD</text>
+  <rect x="760" y="1050" width="160" height="65" rx="18" fill="#000000" fill-opacity="0.4" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1.5"/>
+  <text x="840" y="1092" fill="#ffffff" font-family="monospace" font-size="26" font-weight="bold" text-anchor="middle">08/29</text>
+
+  <!-- Quick Action Toolbar -->
+  <rect x="120" y="1190" width="840" height="100" rx="25" fill="url(#cardGrad)" stroke="#6366f1" stroke-opacity="0.2" stroke-width="2"/>
+  <rect x="140" y="1205" width="260" height="70" rx="20" fill="#4f46e5"/>
+  <text x="270" y="1250" fill="#ffffff" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" text-anchor="middle">نسخ الرقم 📋</text>
+
+  <rect x="420" y="1205" width="240" height="70" rx="20" fill="#1e293b"/>
+  <text x="540" y="1250" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="26" font-weight="bold" text-anchor="middle">إظهار البيانات 👁️</text>
+
+  <rect x="680" y="1205" width="120" height="70" rx="20" fill="#3b82f6" fill-opacity="0.2"/>
+  <text x="740" y="1250" fill="#60a5fa" font-family="system-ui, sans-serif" font-size="28" text-anchor="middle">✏️</text>
+
+  <rect x="820" y="1205" width="120" height="70" rx="20" fill="#ef4444" fill-opacity="0.2"/>
+  <text x="880" y="1250" fill="#f87171" font-family="system-ui, sans-serif" font-size="28" text-anchor="middle">🗑️</text>
+
+  <!-- Network / Accounts List Card -->
+  <rect x="40" y="1330" width="1000" height="180" rx="30" fill="url(#cardGrad)" stroke="#a855f7" stroke-opacity="0.2" stroke-width="2"/>
+  <circle cx="940" cy="1420" r="45" fill="#a855f7" fill-opacity="0.15"/>
+  <text x="940" y="1435" fill="#c084fc" font-family="system-ui, sans-serif" font-size="40" text-anchor="middle">📶</text>
+  <text x="860" y="1405" fill="#ffffff" font-family="system-ui, sans-serif" font-size="34" font-weight="bold" text-anchor="end">Home Fiber Wi-Fi 6</text>
+  <text x="860" y="1455" fill="#94a3b8" font-family="monospace" font-size="28" text-anchor="end">WPA3-Personal • 5GHz</text>
+
+  <rect x="40" y="1540" width="1000" height="180" rx="30" fill="url(#cardGrad)" stroke="#06b6d4" stroke-opacity="0.2" stroke-width="2"/>
+  <circle cx="940" cy="1630" r="45" fill="#06b6d4" fill-opacity="0.15"/>
+  <text x="940" y="1645" fill="#22d3ee" font-family="system-ui, sans-serif" font-size="40" text-anchor="middle">✉️</text>
+  <text x="860" y="1615" fill="#ffffff" font-family="system-ui, sans-serif" font-size="34" font-weight="bold" text-anchor="end">Work Primary Email</text>
+  <text x="860" y="1665" fill="#94a3b8" font-family="monospace" font-size="28" text-anchor="end">contact@company.sa</text>
+
+  <!-- Bottom Navigation Bar -->
+  <rect x="40" y="1760" width="1000" height="120" rx="40" fill="#0b1120" stroke="#6366f1" stroke-opacity="0.3" stroke-width="2"/>
+  <text x="250" y="1835" fill="#818cf8" font-family="system-ui, sans-serif" font-size="32" font-weight="bold" text-anchor="middle">🔒 الخزنة</text>
+  <text x="540" y="1835" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="32" text-anchor="middle">👥 الأشخاص</text>
+  <text x="830" y="1835" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="32" text-anchor="middle">💳 الديون</text>
+</svg>

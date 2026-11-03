@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1329" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="128" fill="url(#bgGrad)" />
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="none" stroke="url(#accentGrad)" stroke-width="8" stroke-opacity="0.3" />
+  
+  <!-- Shield Outline -->
+  <path d="M256 96 L384 144 V256 C384 340 328 408 256 432 C184 408 128 340 128 256 V144 Z" fill="none" stroke="url(#accentGrad)" stroke-width="20" stroke-linejoin="round" />
+  
+  <!-- Lock Symbol -->
+  <rect x="208" y="240" width="96" height="80" rx="16" fill="url(#goldGrad)" />
+  <path d="M224 240 V208 C224 190.3 238.3 176 256 176 C273.7 176 288 190.3 288 208 V240" fill="none" stroke="url(#goldGrad)" stroke-width="16" stroke-linecap="round" />
+  <circle cx="256" cy="275" r="10" fill="#020617" />
+  <path d="M256 285 V300" stroke="#020617" stroke-width="6" stroke-linecap="round" />
+</svg>

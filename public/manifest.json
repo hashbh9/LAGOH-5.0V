@@ -1,0 +1,107 @@
+{
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait-primary",
+  "dir": "rtl",
+  "lang": "ar",
+  "name": "LAGOH",
+  "short_name": "LAGOH",
+  "description": "تطبيق آمن لإدارة المعاملات المالية والخزنة السريّة والشبكات محلياً 100%",
+  "theme_color": "#070b16",
+  "background_color": "#070b16",
+  "categories": [
+    "finance",
+    "utilities",
+    "productivity"
+  ],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "type": "image/png",
+      "sizes": "180x180",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "monochrome"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshots/mobile-preview.svg",
+      "sizes": "1080x1920",
+      "type": "image/svg+xml",
+      "form_factor": "narrow",
+      "label": "سجل الديون والمعاملات المالية - الجوال"
+    },
+    {
+      "src": "/screenshots/desktop-preview.svg",
+      "sizes": "1920x1080",
+      "type": "image/svg+xml",
+      "form_factor": "wide",
+      "label": "الخزنة الرقمية والبطاقات البنكية - الحاسوب"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "سجل المعاملات والديون",
+      "short_name": "الديون",
+      "url": "/?tab=debts",
+      "description": "عرض وتوثيق المستحقات والالتزامات المالية",
+      "icons": [
+        {
+          "src": "/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "الخزنة الرقمية المشفرة",
+      "short_name": "الخزنة",
+      "url": "/?tab=vault",
+      "description": "إدارة كلمات المرور وشبكات الواي فاي والبطاقات",
+      "icons": [
+        {
+          "src": "/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
